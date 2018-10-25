@@ -5,7 +5,7 @@ Om de woordenwolk te laten zien op de pagina hebben we ervoor gekozen om een afb
 ### Wat werkt?	
 Het maken van de woordwolk werkt. Elke keer als een gebruiker een vraag zoekt van goeievragen wordt er een woordwolk op de website geplaatst. Dit is ook te zien in de screenshot hieronder. 
 
-[[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/wordcloud.png]
+[[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/wordcloud.png|alt=octocat]]
 Het werkt om het aantal vragen per jaar te laten zien van een bepaalde zoekopdracht. Daarnaast is het mogelijk om het simpel uit te breiden in de back-end, maar de front-end heeft meer werk nodig om het te doen voor het aantal vragen per categorie.
 		
 ### Evaluatie	
