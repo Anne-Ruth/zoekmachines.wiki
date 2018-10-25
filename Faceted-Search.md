@@ -1,7 +1,5 @@
-### Fefilterd Zoeken 
+### Wat hebben we gedaan?
 
-## Wat hebben we gedaan?
+### Wat werkt?
 
-## Wat werkt?
-
-## Evaluatie
+### Evaluatie
