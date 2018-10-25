@@ -11,8 +11,13 @@ https://docs.google.com/presentation/d/1i7yWiYMuvnS93fv9_EDcFeaxLRUGZMLkTssSm7SB
 
 ## Table of contents:
 [[Simpel zoeken|Simple Search]]
+
 [[Geavanceerd zoeken|Advanced Search]]
+
 [[Woordenwolk|Wordcloud]]
+
 [[Tijdlijn|Timeline]]
+
 [[Gefilterd zoeken|Faceted Search]]
+
 [[Evaluatie|Evaluation]]
