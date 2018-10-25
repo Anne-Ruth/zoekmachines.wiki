@@ -3,18 +3,10 @@ Om de woordenwolk te laten zien op de pagina hebben we ervoor gekozen om een afb
 
 
 ### Wat werkt?	
-Het maken van de woordwolk werkt. Elke keer als een gebruiker een vraag zoekt van goeievragen wordt er een woordwolk op de website geplaatst. Een voorbeeld van de woordwolk is te zien in de screenshot hieronder. De stopwoorden eruit halen werkt, alleen sommige woorden als . 
+Het maken van de woordwolk werkt. Elke keer als een gebruiker een vraag zoekt van goeievragen wordt er een woordwolk op de website geplaatst. Een voorbeeld van de woordwolk is te zien in de screenshot hieronder. De stopwoorden eruit halen werkt, alleen sommige woorden als 'wel' of 'welke' worden niet gezien als stopwoorden. 
 
 [[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/wordcloud.png|alt=octocat]]
 
-
-Het werkt om het aantal vragen per jaar te laten zien van een bepaalde zoekopdracht. Daarnaast is het mogelijk om het simpel uit te breiden in de back-end, maar de front-end heeft meer werk nodig om het te doen voor het aantal vragen per categorie.
 		
 ### Evaluatie	
-Het idee van een algemeen object was goed, maar slecht uitgewerkt of gebruikt. Desondanks onze tijdlijn makkelijk uit te breiden is voor andere doeleinden, werkt het nu alleen voor data per jaar. Het diagram zelf werkt goed en ziet er goed uit.
-
-### Wat werkt?			
-Het werkt om het aantal vragen per jaar te laten zien van een bepaalde zoekopdracht. Daarnaast is het mogelijk om het simpel uit te breiden in de back-end, maar de front-end heeft meer werk nodig om het te doen voor het aantal vragen per categorie.
-		
-### Evaluatie	
-Het idee van een algemeen object was goed, maar slecht uitgewerkt of gebruikt. Desondanks onze tijdlijn makkelijk uit te breiden is voor andere doeleinden, werkt het nu alleen voor data per jaar. Het diagram zelf werkt goed en ziet er goed uit.
+Het opvangen van meerdere stopwoorden zou een toegevoegde waarde zijn aan de woordwolk. Wij hebben gekozen om de df te gebruiken, alleen weten we niet of dit de beste optie is. We zijn er wel van uit gegaan, maar om het zeker te weten zouden de woordwolken vergeleken moeten worden. Verder werkt de woordwolk erg goed.
