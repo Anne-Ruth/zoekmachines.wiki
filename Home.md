@@ -8,5 +8,5 @@ Felix Hoekstra - 11330600
 
 ### Slides:
 slides link
-
+[Tijdlijn|Timeline]
 ## Table of contents:
