@@ -9,7 +9,7 @@ Felix Hoekstra - 11330600
 ## Slides:
 https://docs.google.com/presentation/d/1i7yWiYMuvnS93fv9_EDcFeaxLRUGZMLkTssSm7SBGFs/edit?usp=sharing
 
-## Table of contents:
+## Inhoud:
 [[Simpel zoeken|Simple Search]]
 
 [[Geavanceerd zoeken|Advanced Search]]
