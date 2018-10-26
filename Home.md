@@ -14,10 +14,10 @@ https://docs.google.com/presentation/d/1i7yWiYMuvnS93fv9_EDcFeaxLRUGZMLkTssSm7SB
 
 [[Geavanceerd zoeken|Geavanceerd zoeken]]
 
-[[Woordenwolk|Wordcloud]]
+[[Woordenwolk|Woordenwolk]]
 
-[[Tijdlijn|Timeline]]
+[[Tijdlijn|Tijdlijn]]
 
-[[Gefilterd zoeken|Faceted Search]]
+[[Gefilterd zoeken|Gefilterd zoeken]]
 
 [[Evaluatie|Evaluatie]]
