@@ -12,7 +12,7 @@ https://docs.google.com/presentation/d/1i7yWiYMuvnS93fv9_EDcFeaxLRUGZMLkTssSm7SB
 ## Inhoud:
 [[Simpel zoeken|Simple Search]]
 
-[[Geavanceerd zoeken|Advanced Search]]
+[[Geavanceerd zoeken|Geavanceerd zoeken]]
 
 [[Woordenwolk|Wordcloud]]
 
@@ -20,4 +20,4 @@ https://docs.google.com/presentation/d/1i7yWiYMuvnS93fv9_EDcFeaxLRUGZMLkTssSm7SB
 
 [[Gefilterd zoeken|Faceted Search]]
 
-[[Evaluatie|Evaluation]]
+[[Evaluatie|Evaluatie]]
