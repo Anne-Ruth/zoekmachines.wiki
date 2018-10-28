@@ -11,5 +11,5 @@ Mocht er gekozen zijn om te zoeken op gebruikersexpertise wordt er op de resulta
 [[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/zoekmachines4.png|alt=advanced]]   
 [[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/zoekmachines3.png|alt=advanced]]    
 
-### Evaluatie?    
+### Evaluatie    
 Het simpel zoeken werkt zoals het zou moeten, ElasticSearch en Flask voeren het zoeken uit. In de top 10 documenten van de resultaten zitten enige documenten die relevant zijn. De velden waarin gezocht wordt om een query te matchen zouden nog onder de loep genomen kunnen worden, zodat documenten met niet-relevante vragen en antwoorden buiten wegen worden gelaten bij de resultaten. 
