@@ -9,4 +9,7 @@ Als er gezocht werd op vragen komt men op een resultaten pagina waar de gevonden
 [[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/zoekmachines.png|alt=advanced]]   
 Mocht er gekozen zijn om te zoeken op gebruikersexpertise wordt er op de resultatenpagina de gebruikersId's getoont die een expertise hebben die met de query matcht. Net zoals bij de vragen kan men ook op de gebruiker klikken om zo naar de gebruikers pagina te gaan waar alle antwoorden staan die dit persoon gegeven heeft.    
 [[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/zoekmachines4.png|alt=advanced]]   
-[[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/zoekmachines3.png|alt=advanced]]
+[[https://github.com/Anne-Ruth/zoekmachines/blob/master/static/img/zoekmachines3.png|alt=advanced]]    
+
+### Wat werkt, wat werkt niet?    
+Het simpel zoeken werkt zoals het zou moeten. 
